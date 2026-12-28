@@ -6,4 +6,3 @@ __pycache__/
 .ipynb_checkpoints/
 .env
 air-quality-git/
-data/air_quality_clean.csv
