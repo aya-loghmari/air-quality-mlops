@@ -1,0 +1,9 @@
+venv/
+mlruns/
+mlflow.db
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+air-quality-git/
+data/air_quality_clean.csv
